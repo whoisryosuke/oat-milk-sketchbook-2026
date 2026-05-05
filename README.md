@@ -1,43 +1,13 @@
-# Astro Starter Kit: Minimal
+# Oat Milk Astro
 
-```sh
-yarn create astro@latest -- --template minimal
-```
+Astro starter with React, Panda CSS, and the Oat Milk design system preset.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+> ⚠️ Warning: This requires linking the Oat Milk Styled System library, it's not explicitly included in the `package.json`.
 
-## 🚀 Project Structure
+## Development
 
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
-
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `yarn install`             | Installs dependencies                            |
-| `yarn dev`             | Starts local dev server at `localhost:4321`      |
-| `yarn build`           | Build your production site to `./dist/`          |
-| `yarn preview`         | Preview your build locally, before deploying     |
-| `yarn astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `yarn astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+1. `git clone` clone project
+1. `yarn` install dependencies
+1. `yarn link` inside Oat Milk Styled System package.
+1. `yarn link "@whoisryosuke/oat-milk-styled-system"` install in this project
+1. `yarn dev` run project
