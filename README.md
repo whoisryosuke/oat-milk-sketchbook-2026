@@ -2,7 +2,7 @@
 
 Astro starter with React, Panda CSS, and the Oat Milk design system preset.
 
-> ⚠️ Warning: This requires linking the Oat Milk Styled System library, it's not explicitly included in the `package.json`.
+> ⚠️ Warning: This requires linking [the Oat Milk Styled System library](https://github.com/whoisryosuke/oat-milk-design/tree/panda-css-monorepo/packages/styled-system), it's not explicitly included in the `package.json`.
 
 ## Development
 
